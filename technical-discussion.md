@@ -67,7 +67,7 @@ There might be even more data to a post like:
 
 Here we go. Feel free to contribute to this discussion!
 # Other tools and projects
-Which other tools or projects might be helpful for this pluginß Which might be worth a look at? Please add a link and a short description!
+Which other tools or projects might be helpful for this plugin? Which might be worth a look at? Please add a link and a short description!
 # Frameworks
 Which frameworks might be worth considering?
 # Interfaces
