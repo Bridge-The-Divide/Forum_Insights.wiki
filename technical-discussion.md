@@ -65,5 +65,9 @@ There might be even more data to a post like:
 * How to detect and remove 'bad contributors' that might want to try to implement backdoors or other bad code to our plugin?
 
 Here we go. Feel free to contribute to this discussion!
-
+# Other tools and projects
+please add a link and a short description!
+# Frameworks
+# Interfaces
+# Security
 
