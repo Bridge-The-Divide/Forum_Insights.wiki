@@ -9,3 +9,7 @@ We believe in a modular approach, where Forum_Insights serves as one piece of a 
 Forum_Insights is designed as a universal plugin adaptable to a wide range of forum software, including phpBB, MyBB, Discourse, and modern platforms like Discord. Our approach involves developing flexible interfaces that allow seamless integration with these varied systems, ensuring compatibility and functionality across the board. Additionally, Forum_Insights connects with various Large Language Models (LLMs) through customizable interfaces, enabling advanced NLP capabilities. This modular and adaptable design ensures that Forum_Insights can enhance discussion analysis and user engagement in virtually any online community setting. 
 
 There are various pages to discuss details of this plugin:
+* A [general discussion](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/general-project-discussion)
+* An [ethical discussion](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/ethical-and-legal-discussion)
+* A [technical discussion](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/technical-discussion)
+* more to come on demand.
