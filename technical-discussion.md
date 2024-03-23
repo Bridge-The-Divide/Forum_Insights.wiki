@@ -22,10 +22,10 @@ The basic workflow could be like this:
 4. It then collects the answers, bakes them together, and posts the consolidated result as a new posting into the thread.
 
 There are some more considerations:
-5. Some forum software might provide functionality to put our posts in the first place or into a dedicated place inside the forum. Our plugin should at least forsee this and allow to configure this, if the very interface to the specific forum software allows for this.
-6. Our plugin could recognize its own posts and exclude them from the analysis or use them to display trends and other things.
-7. Our plugin should also collect links to various postings to allow for guiding users to specific postings (like out of a graph).
-8. Our plugin should also collect all links INSIDE postings to allow for overviews of links and references.
+* Some forum software might provide functionality to put our posts in the first place or into a dedicated place inside the forum. Our plugin should at least forsee this and allow to configure this, if the very interface to the specific forum software allows for this.
+* Our plugin could recognize its own posts and exclude them from the analysis or use them to display trends and other things.
+* Our plugin should also collect links to various postings to allow for guiding users to specific postings (like out of a graph).
+* Our plugin should also collect all links INSIDE postings to allow for overviews of links and references.
 
 ## Postings typically contain the following data:
 * A timestamp of the last edit,
