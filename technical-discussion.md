@@ -31,10 +31,10 @@ There are some more considerations:
 * A timestamp of the last edit,
 * A username or -ID. (our analysis might be set to anonymous, so we should anonymize as early as possible in our pipeline if configured for anonymous analysis),
 * A text containing
-** The posting text itself,
-** Pictures,
-** Videos,
-** Links
+   * The posting text itself,
+   * Pictures,
+   * Videos,
+   * Links
 There might be even more data to a post like:
 * Ratings,
 * Responses (which are in general posts by themselves but linked to a specific post)
@@ -66,8 +66,11 @@ There might be even more data to a post like:
 
 Here we go. Feel free to contribute to this discussion!
 # Other tools and projects
-please add a link and a short description!
+Which other tools or projects might be helpful for this pluginß Which might be worth a look at? Please add a link and a short description!
 # Frameworks
+Which frameworks might be worth considering?
 # Interfaces
+Which interfaces should we take into account?
 # Security
+What are your thoughts about security?
 
