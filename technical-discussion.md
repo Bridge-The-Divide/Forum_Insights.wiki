@@ -9,7 +9,7 @@ Let's talk about:
 # Architecture
 The basic structure is:
 1. There is kind of a kernel that's connected by means of ...
-2. various interfaces to various forum software like phpBB, MyBB, Discourse, or platforms like Discord which allows retrieving threads or even groups of threads.
+2. a specific interfaces to a forum software like phpBB, MyBB, Discourse, or platforms like Discord which allows retrieving threads or even groups of threads. Various interfaces to various software solutions shall be available.
 3. There are various interfaces to analytic tools like various LLMs or others to send the threads to and receive answers like summaries or diagrams. In the current situation as of 2024, this might be realized by a custom GPT or by "make.com" i.e.
 4. There is a backend to allow for the configuration of the kernel and its functionalities. 
 5. For the backend there might be various UI to seamlessly implement the plugin into various host software systems like the above mentioned.
