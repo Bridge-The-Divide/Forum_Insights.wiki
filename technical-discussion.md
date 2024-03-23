@@ -35,6 +35,7 @@ There are some more considerations:
    * Pictures,
    * Videos,
    * Links
+
 There might be even more data to a post like:
 * Ratings,
 * Responses (which are in general posts by themselves but linked to a specific post)
