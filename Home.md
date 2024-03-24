@@ -7,18 +7,18 @@ Our society faces unprecedented division, with digital forums becoming battlegro
 ## Example
 The following Example shall give an idea of how such a summary might look like:
 
-"Welcome to the Forum_Insighter analysis of a vibrant discussion centered around Covid measures and vaccinations. This discourse reveals a spectrum of opinions, categorized into three principal viewpoints:
+"Welcome to the Forum_Insighter analysis #22 from March 2022 of a vibrant discussion centered around **Covid measures and vaccinations**. This discourse reveals a spectrum of opinions, categorized into three principal viewpoints:
 
 ### Pro-Measures and Vaccination (72% of postings): 
 The majority believe that the Covid measures are justified and effective. Some concede that certain measures may have been somewhat excessive or prematurely implemented, failing to achieve their intended outcomes. Overall, this group strongly supports vaccination, viewing a high vaccination rate as crucial for overcoming the Covid crisis.
 
 Evidence presented by this group includes:
-[Fictitious Link 1]
-[Fictitious Link 2]
-[Fictitious Link 3]
-[Fictitious Link 4]
-[Fictitious Link 5]
-Most active posters in this category: [Fictitious Link to List]
+[Fictitious Link 1](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home/_edit)
+[Fictitious Link 2](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home/_edit)
+[Fictitious Link 3](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home/_edit)
+[Fictitious Link 4](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home/_edit)
+[Fictitious Link 5](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home/_edit)
+Most active posters in this category: [Fictitious Link to List](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home/_edit)
 
 ### Against Measures and Vaccination (17% of postings): 
 A smaller segment argues that Covid measures have failed to achieve their goals and are therefore unjustified. Generally, these posters are against vaccination, especially mandatory vaccination.
