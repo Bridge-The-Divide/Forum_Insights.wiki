@@ -43,7 +43,7 @@ Evidence presented by this group includes:
 Most active posters in this category: [Fictitious Link to List](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home)
 Uncategorized Opinions (3% of postings): A small fraction of postings do not align distinctly with any of the above groups.
 
-This analysis by ForumInsighter aims to provide a structured overview of the discourse, enabling forum users to quickly grasp the essence of the conversation, explore diverse arguments, and engage more effectively."
+This analysis by Forum_Insighter aims to provide a structured overview of the discourse, enabling forum users to quickly grasp the essence of the conversation, explore diverse arguments, and engage more effectively."
 
 ## Approach
 We believe in a modular approach, where Forum_Insights serves as one piece of a larger puzzle. This module focuses on analyzing forum discussions, offering summaries, sentiment analyses, and visualizing the spectrum of opinions. It’s a step towards creating more cohesive digital communities.
