@@ -1,9 +1,50 @@
 # Forum_Insights: 
-## Bridging Divides in Digital Spaces
+## Vision
 Imagine enhancing your forum with a plugin that not only automatically precedes long threads with a concise summary but also visualizes diverse opinions and presents all posted links and references in an accessible way. This core value proposition of our tool aims to make discussions more navigable and engaging, also enabling users to more comprehensively understand the variety of perspectives shared within the community. 
 Welcome to Forum_Insights, a project born from the necessity to address the growing division within our society. In an era where digital discussions often descend into echo chambers, our mission is to foster understanding and bridge gaps through thoughtful dialogue and technological innovation.
 ## Our Mission
 Our society faces unprecedented division, with digital forums becoming battlegrounds rather than spaces for constructive discourse. Forum_Insights aims to counteract this by developing tools that encourage balanced discussions, provide insightful summaries, and highlight diverse perspectives.
+## Example
+The following Example shall give an idea of how such a summary might look like:
+
+Welcome to the ForumInsighter Plugin analysis of a vibrant discussion centered around Covid measures and vaccinations. This discourse reveals a spectrum of opinions, categorized into three principal viewpoints:
+
+### Pro-Measures and Vaccination (72% of postings): 
+The majority believe that the Covid measures are justified and effective. Some concede that certain measures may have been somewhat excessive or prematurely implemented, failing to achieve their intended outcomes. Overall, this group strongly supports vaccination, viewing a high vaccination rate as crucial for overcoming the Covid crisis.
+
+Evidence presented by this group includes:
+[Fictitious Link 1]
+[Fictitious Link 2]
+[Fictitious Link 3]
+[Fictitious Link 4]
+[Fictitious Link 5]
+Most active posters in this category: [Fictitious Link to List]
+
+### Against Measures and Vaccination (17% of postings): 
+A smaller segment argues that Covid measures have failed to achieve their goals and are therefore unjustified. Generally, these posters are against vaccination, especially mandatory vaccination.
+
+Evidence presented by this group includes:
+[Fictitious Link 1]
+[Fictitious Link 2]
+[Fictitious Link 3]
+[Fictitious Link 4]
+[Fictitious Link 5]
+[Fictitious Link 6]
+[Fictitious Link 7]
+Most active posters in this category: [Fictitious Link to List]
+
+### Indifferent/Moderate Viewpoint (8% of postings): 
+This group adopts a stance somewhere between the extremes, advocating for understanding of opposing views and seeking to calm the discussion. Notably, these posters often engage in lengthy discussions.
+
+Evidence presented by this group includes:
+[Fictitious Link 1]
+[Fictitious Link 2]
+[Fictitious Link 3]
+Most active posters in this category: [Fictitious Link to List]
+Uncategorized Opinions (3% of postings): A small fraction of postings do not align distinctly with any of the above groups.
+
+This analysis by ForumInsighter aims to provide a structured overview of the discourse, enabling forum users to quickly grasp the essence of the conversation, explore diverse arguments, and engage more effectively.
+
 ## Approach
 We believe in a modular approach, where Forum_Insights serves as one piece of a larger puzzle. This module focuses on analyzing forum discussions, offering summaries, sentiment analyses, and visualizing the spectrum of opinions. It’s a step towards creating more cohesive digital communities.
 Forum_Insights is designed as a universal plugin adaptable to a wide range of forum software, including phpBB, MyBB, Discourse, and modern platforms like Discord. Our approach involves developing flexible interfaces that allow seamless integration with these varied systems, ensuring compatibility and functionality across the board. Additionally, Forum_Insights connects with various Large Language Models (LLMs) through customizable interfaces, enabling advanced NLP capabilities. This modular and adaptable design ensures that Forum_Insights can enhance discussion analysis and user engagement in virtually any online community setting. 
