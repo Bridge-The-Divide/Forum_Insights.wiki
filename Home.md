@@ -7,7 +7,7 @@ Our society faces unprecedented division, with digital forums becoming battlegro
 ## Example
 The following Example shall give an idea of how such a summary might look like:
 
-Welcome to the ForumInsighter Plugin analysis of a vibrant discussion centered around Covid measures and vaccinations. This discourse reveals a spectrum of opinions, categorized into three principal viewpoints:
+"Welcome to the Forum_Insighter analysis of a vibrant discussion centered around Covid measures and vaccinations. This discourse reveals a spectrum of opinions, categorized into three principal viewpoints:
 
 ### Pro-Measures and Vaccination (72% of postings): 
 The majority believe that the Covid measures are justified and effective. Some concede that certain measures may have been somewhat excessive or prematurely implemented, failing to achieve their intended outcomes. Overall, this group strongly supports vaccination, viewing a high vaccination rate as crucial for overcoming the Covid crisis.
@@ -43,7 +43,7 @@ Evidence presented by this group includes:
 Most active posters in this category: [Fictitious Link to List]
 Uncategorized Opinions (3% of postings): A small fraction of postings do not align distinctly with any of the above groups.
 
-This analysis by ForumInsighter aims to provide a structured overview of the discourse, enabling forum users to quickly grasp the essence of the conversation, explore diverse arguments, and engage more effectively.
+This analysis by ForumInsighter aims to provide a structured overview of the discourse, enabling forum users to quickly grasp the essence of the conversation, explore diverse arguments, and engage more effectively."
 
 ## Approach
 We believe in a modular approach, where Forum_Insights serves as one piece of a larger puzzle. This module focuses on analyzing forum discussions, offering summaries, sentiment analyses, and visualizing the spectrum of opinions. It’s a step towards creating more cohesive digital communities.
