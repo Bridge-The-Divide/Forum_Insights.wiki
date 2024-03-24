@@ -13,34 +13,34 @@ The following Example shall give an idea of how such a summary might look like:
 The majority believe that the Covid measures are justified and effective. Some concede that certain measures may have been somewhat excessive or prematurely implemented, failing to achieve their intended outcomes. Overall, this group strongly supports vaccination, viewing a high vaccination rate as crucial for overcoming the Covid crisis.
 
 Evidence presented by this group includes:
-[Fictitious Link 1](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home/_edit)
-[Fictitious Link 2](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home/_edit)
-[Fictitious Link 3](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home/_edit)
-[Fictitious Link 4](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home/_edit)
-[Fictitious Link 5](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home/_edit)
-Most active posters in this category: [Fictitious Link to List](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home/_edit)
+[Fictitious Link 1](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home)
+[Fictitious Link 2](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home)
+[Fictitious Link 3](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home)
+[Fictitious Link 4](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home)
+[Fictitious Link 5](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home)
+Most active posters in this category: [Fictitious Link to List](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home)
 
 ### Against Measures and Vaccination (17% of postings): 
 A smaller segment argues that Covid measures have failed to achieve their goals and are therefore unjustified. Generally, these posters are against vaccination, especially mandatory vaccination.
 
 Evidence presented by this group includes:
-[Fictitious Link 1]
-[Fictitious Link 2]
-[Fictitious Link 3]
-[Fictitious Link 4]
-[Fictitious Link 5]
-[Fictitious Link 6]
-[Fictitious Link 7]
-Most active posters in this category: [Fictitious Link to List]
+[Fictitious Link 1](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home)
+[Fictitious Link 2](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home)
+[Fictitious Link 3](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home)
+[Fictitious Link 4](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home)
+[Fictitious Link 5](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home)
+[Fictitious Link 6](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home)
+[Fictitious Link 7](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home)
+Most active posters in this category: [Fictitious Link to List](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home)
 
 ### Indifferent/Moderate Viewpoint (8% of postings): 
 This group adopts a stance somewhere between the extremes, advocating for understanding of opposing views and seeking to calm the discussion. Notably, these posters often engage in lengthy discussions.
 
 Evidence presented by this group includes:
-[Fictitious Link 1]
-[Fictitious Link 2]
-[Fictitious Link 3]
-Most active posters in this category: [Fictitious Link to List]
+[Fictitious Link 1](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home)
+[Fictitious Link 2](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home)
+[Fictitious Link 3](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home)
+Most active posters in this category: [Fictitious Link to List](https://github.com/Bridge-The-Divide/Forum_Insights/wiki/Home)
 Uncategorized Opinions (3% of postings): A small fraction of postings do not align distinctly with any of the above groups.
 
 This analysis by ForumInsighter aims to provide a structured overview of the discourse, enabling forum users to quickly grasp the essence of the conversation, explore diverse arguments, and engage more effectively."
